@@ -18,6 +18,8 @@
     * Spawn Area (Respawn)
     * Death Penalty Area
     * Score (Secondary Item)
-
+  * Scoring
+    * Primarily by Capture Points
+    * Also by PvP Kills (just for ties?)
 
 # Planned Features
