@@ -7,10 +7,16 @@
   * Post Game
     * Vote for Next Map
 2. Game Mechanics
+  * Spawn Points
+    * Initial, Respawn, Death Penalty
+    * Custom Block with GUI for Setup
   * Capture Points
+    * Custom Block with GUI for Setup
     * Visual - Vertical Beacon and/or Exact Waypoint
     * Shared or Team-Specific
     * Score (Main Item)
+  * No Block-Breaking
+    * Intercept & Allow only Cobble
   * Force Field
     * Visual - Specialized Block & Effect
   * PvP - Teams
@@ -23,3 +29,19 @@
     * Also by PvP Kills (just for ties?)
 
 # Planned Features
+1. Custom Sounds
+  * On Game Start, Nearing Time Limit, Game End
+  * On Capture, Kill (Streak)
+2. Custom Blocks
+  * Base-Building Maps
+    * Easily Breakable by Own Team, but more Durable against Other Team
+    * Or, Breakable only by Explosives, etc.
+3. Custom Items
+  * Place-able, Drive-able, Break-able (by Arrows/Swords/More)
+  * Examples:
+    * Sentry Gun
+    * Vehicles
+4. AI Minions
+  * Team Based
+5. Random Map Generation
+  * Generate using pre-built Modules  (i.e. Demon Depths)
