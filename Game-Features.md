@@ -45,3 +45,6 @@
   * Team Based
 5. Random Map Generation
   * Generate using pre-built Modules  (i.e. Demon Depths)
+6. HUD
+  * Show Team Score - Captures & Kills
+  * Show Time Remaining
