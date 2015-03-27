@@ -41,6 +41,7 @@
   * Examples:
     * Sentry Gun
     * Vehicles
+    * Land Mines
 4. AI Minions
   * Team Based
 5. Random Map Generation
