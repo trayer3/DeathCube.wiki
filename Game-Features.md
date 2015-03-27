@@ -49,3 +49,5 @@
 6. HUD
   * Show Team Score - Captures & Kills
   * Show Time Remaining
+7. Classes
+  * Various abilities, strengths, and weaknesses
