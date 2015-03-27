@@ -51,3 +51,9 @@
   * Show Time Remaining
 7. Classes
   * Various abilities, strengths, and weaknesses
+8. Potion Belt
+  * Extra storage location for potions
+  * Ability to throw potions similar to firing arrows (charge for more range)
+    * Slingshot item/tool (?)
+  * Start each life with various potions.  Or each on a cool-down regardless of deaths.
+  * Starting to sound like spells/abilities ...
