@@ -42,6 +42,12 @@
     * Sentry Gun
     * Vehicles
     * Land Mines
+  * Custom Arrows:
+    * Would require a way to equip a given type of arrow.
+    * Maybe a hot-key to switch equipped types?
+    * Bouncy - ricochet a few times.
+    * Obstructing - creates a patch of cobwebs.
+    * Slowing - gives slowness to target.
 4. AI Minions
   * Team Based
 5. Random Map Generation
@@ -57,3 +63,4 @@
     * Slingshot item/tool (?)
   * Start each life with various potions.  Or each on a cool-down regardless of deaths.
   * Starting to sound like spells/abilities ...
+9. Custom 
