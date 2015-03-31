@@ -36,6 +36,12 @@
   * Base-Building Maps
     * Easily Breakable by Own Team, but more Durable against Other Team
     * Or, Breakable only by Explosives, etc.
+  * Item Drop Blocks
+    * Like Lucky Blocks, but give items related to map/game
+    * Arrows, power-ups, etc.
+    * Animation when activated (left or right click)
+    * Respawn time
+    * Interface for setting up block when not in game?  Plus master interface to edit all blocks at once?
 3. Custom Items
   * Place-able, Drive-able, Break-able (by Arrows/Swords/More)
   * Examples:
