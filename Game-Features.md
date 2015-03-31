@@ -63,4 +63,3 @@
     * Slingshot item/tool (?)
   * Start each life with various potions.  Or each on a cool-down regardless of deaths.
   * Starting to sound like spells/abilities ...
-9. Custom 
