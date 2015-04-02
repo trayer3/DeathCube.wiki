@@ -42,6 +42,13 @@
     * Animation when activated (left or right click)
     * Respawn time
     * Interface for setting up block when not in game?  Plus master interface to edit all blocks at once?
+  * Capture Point Warp Blocks
+    * Blocks meant for placement in Team Base
+    * Become active once a Capture Point has been captured
+      * Block changes texture or becomes glowing/animated
+    * Teleports player to the Captured Point
+    * Use GUI to specify which Point it links to
+    * In GUI, allow buff or de-buff on teleport (speed boost or slowing)
 3. Custom Items
   * Place-able, Drive-able, Break-able (by Arrows/Swords/More)
   * Examples:
